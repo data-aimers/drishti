@@ -1,15 +1,15 @@
 ---
-title: ParkSight
-emoji: 🅿️
+title: DRISHTI
+emoji: 🚦
 colorFrom: purple
 colorTo: indigo
 sdk: docker
 app_port: 8501
 pinned: false
-short_description: Parking-induced congestion intelligence for Bengaluru
+short_description: Digital Real-time Intelligence for Smart Hotspot & Traffic Insights
 ---
 
-# ParkSight — Parking-Induced Congestion Intelligence (Bengaluru)
+# दृष्टि — DRISHTI — Digital Real-time Intelligence for Smart Hotspot & Traffic Insights (Bengaluru)
 
 AI-driven parking-violation intelligence that **detects illegal-parking
 hotspots and quantifies their impact on traffic flow**, then **forecasts where
